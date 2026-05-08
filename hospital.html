@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>أكتوبر الوردي — المستشفى الشريك</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="اكتوبر الوردي.png">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">🎗 <span class="brand-title">أكتوبر الوردي</span></a>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن سرطان الثدي</a>
+        <a href="awareness.html">التوعية</a>
+        <a href="hospital.html" class="active cta">المستشفى</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card article">
+      <h2 class="section-title"><span class="dot"></span> شراكة المستشفى — حجز الفحص وخياراته</h2>
+      <p>نفتخر بالشراكة مع المستشفى/المركز الطبي الشريك لتسهيل إجراءات الحجز للفحوصات التشخيصية مثل:</p>
+
+      <ul>
+        <li><strong>الماموغرام:</strong> التصوير الشعاعي للثدي للمراقبة الدورية، موصى به حسب توصيات الأعمار.</li>
+        <li><strong>الموجات فوق الصوتية (سونار):</strong> مفيد للثدي الكثيف أو لتقييم تكتلات مُحددة.</li>
+        <li><strong>الخزعة (Biopsy):</strong> أخذ عيّنة نسيجية لتحليلها في حال الاشتباه.</li>
+      </ul>
+
+      <h3>كيفية الحجز</h3>
+      <p>انقروا على زر الحجز أسفل الصفحة للوصول لموقع المستشفى أو استعملوا رقم الاتصال للحجز المباشر وان وفر طرق اخرى استخدمها.</p>
+
+      <h3>ماذا تتوقّعين في يوم الفحص؟</h3>
+      <ul>
+        <li>تسجيل بياناتك واستمارة معلومات طبية قصيرة.</li>
+        <li>إجراء التصوير الشعاعي أو السونار حسب التوصية.</li>
+        <li>إرشادات بعد الفحص — النتائج تُرسل في العادة خلال أيام مخصصة.</li>
+      </ul>
+
+      <p class="muted">ملحوظة: في حال احتجتِ لفحص عاجل أو ظهور أعراض مقلقة، أخبري المستشفى ليعطوك موعد أسرع.</p>
+    </section>
+
+    <section class="card info-box">
+      <h3>للحجز السريع</h3>
+      <p class="muted">اضغطي الزر للذهاب إلى موقع المستشفى أو استخدمي الرقم أدناه للاتصال.</p>
+
+      <!-- استبدلي href ورقم الهاتف بالقيم الحقيقية للمستشفى عند التوفر -->
+      <p style="margin-top:12px">
+        <a class="btn-hospital" id="hospitalLink" href="https://example-hospital.example" target="_blank">احجزي فحصك الآن</a>
+      </p>
+
+      <p style="margin-top:12px">
+        <a class="btn btn-outline" id="hospitalPhone" href="tel:+96270000000">اتصال سريع: +962 7 0000 000</a>
+      </p>
+    </section>
+  </main>
+
+ 
+ 
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> أكتوبر الوردي — شاركي الوعي، ادعمي الكشف المبكر</p>
+    </div>
+  <script>
+    // تعديل افتراضي — استبدلي هذه القيم بالقيم الحقيقية للمستشفى
+    const hospitalWebsite = 'https://www.khcc.jo/ar/clinical-breast-examination?utm_source=chatgpt.com';
+    const hospitalPhone = '+0096265300460';
+    document.getElementById('hospitalLink').href = hospitalWebsite;
+    document.getElementById('hospitalPhone').href = 'tel:' + hospitalPhone;
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

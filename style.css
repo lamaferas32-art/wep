@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: #fff;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* حاوية عامة */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* 🔹 الهيدر */
+.site-header {
+  background: linear-gradient(90deg, #ff80ab, #ff4081);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.site-header .brand {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.main-nav {
+  float: left;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav .active {
+  border-bottom: 2px solid #fff;
+}
+
+.cta {
+  background: #fff;
+  color: #ff4081 !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* 🔹 البطل (Hero Section) */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 0;
+  flex-wrap: wrap;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #ff4081;
+  margin-bottom: 1rem;
+}
+
+.hero .lead {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 8px 8px 0 0;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #ff80ab, #ff4081);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  border: 2px solid #ff4081;
+  color: #ff4081;
+}
+
+.btn-outline:hover {
+  background: #ff4081;
+  color: #fff;
+}
+
+/* 🔹 الكروت العامة */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* 🔹 شبكة الكروت */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* 🔹 كروت صغيرة */
+.mini-card {
+  background: linear-gradient(145deg, #ffeaf1, #fff);
+  border: 2px solid #ffb6d9;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  animation: fadeInUp 1s ease both;
+}
+
+.mini-card:hover {
+  transform: scale(1.05);
+  border-color: #ff4081;
+  box-shadow: 0 6px 18px rgba(255,64,129,0.2);
+}
+
+.mini-card h3 {
+  color: #ff4081;
+  margin-bottom: 0.8rem;
+}
+
+/* 🔹 الفوتر */
+.site-footer {
+  background: #ff80ab;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* 🔹 أنيميشن */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

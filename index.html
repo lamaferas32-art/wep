@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>أكتوبر الوردي — الرئيسية</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="اكتوبر الوردي.png">
+  <style>
+    /* تنسيق الصناديق الثلاثة */
+    .cards-grid {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .info-box {
+      background-color: #ffeaf1;
+      border: 2px solid #ff7fb0;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      flex: 1 1 250px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .info-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .info-box .stat {
+      font-size: 1.8rem;
+      color: #ff4d94;
+      font-weight: bold;
+    }
+
+    .info-box .stat-label {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    /* إخفاء القسم الذي يحتوي على الـ SVG */
+    .hero-right {
+      display: none;
+    }
+
+    /* تحسين توزيع المحتوى */
+    .hero-left {
+      width: 100%;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">🎗 <span class="brand-title">أكتوبر الوردي</span></a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="about.html">عن سرطان الثدي</a>
+        <a href="awareness.html">التوعية</a>
+        <a href="hospital.html" class="cta">المستشفى</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-home">
+    <section class="hero card soft-glow">
+      <div class="hero-left">
+        <h1>لنجعل الأمل أقوى من الخوف</h1>
+        <p class="lead">أكتوبر الوردي شهر عالمي مكرّس لرفع الوعي بسرطان الثدي. هدفنا تقديم معلومات واضحة ومفيدة، تشجيع النساء على الفحص المبكر، ودعم من تتعرضن لهذه التجربة.</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="awareness.html">تعلمي الفحص الذاتي</a>
+          <a class="btn btn-outline" href="hospital.html">احجزي فحصاً</a>
+        </div>
+
+        <div class="cards-grid">
+          <div class="mini-card info-box">
+            <div class="stat">85%</div>
+            <div class="stat-label">فرص الشفاء عند الكشف المبكر*</div>
+          </div>
+          <div class="mini-card info-box">
+            <div class="stat">أكتوبر</div>
+            <div class="stat-label">شهر التوعية العالمي</div>
+          </div>
+          <div class="mini-card info-box">
+            <div class="stat">مجتمع</div>
+            <div class="stat-label">دعم، مشاركة، تشجيع</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card article">
+      <h2 class="section-title"><span class="dot"></span> ما الذي نقدمه هنا؟</h2>
+      <p>نقدّم محتوى علمي مبسّط، إرشادات للفحص الذاتي، نصائح للحياة الصحية، وأدلة عملية. الهدف أن تكوني مسلحة بالمعلومة لاتخاذ قرارٍ سليم حول صحتك وصحة من حولك.</p>
+
+      <div class="cards-grid">
+        <article class="mini-card">
+          <h3>معلومات موثوقة وسهلة القراءة</h3>
+          <p>نشرح المصطلحات الطبية بلغة بسيطة، ونوجّه المستخدمين إلى خطوات عملية يمكن تطبيقها فوراً.</p>
+        </article>
+
+        <article class="mini-card">
+          <h3>شراكات محلية</h3>
+          <p> روابط مباشرة للمستشفيات المساعدة على حجز الفحص بكل مرونة و سهولة للتسهيل على المستخدمين.</p>
+        </article>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> أكتوبر الوردي — شاركي الوعي، ادعمي الكشف المبكر</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
